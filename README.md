@@ -88,7 +88,7 @@ https://github.com/progdatatofa/ExpensesTracker.git
 
 The following applications were previously deployed on Railway. Their free trial hosting has expired, so the deployment URLs are currently inactive.
 
-**JobHub — Previous Railway Deployment**
+**JobHub — Previously deployed on Railway Deployment**
 
 🔗 https://jobhub-production-f6ba.up.railway.app
 

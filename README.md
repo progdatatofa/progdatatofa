@@ -1,219 +1,131 @@
 
-<div align="center">
+# Yahaya Mustapha Ismail
 
-# YAHAYA MUSTAPHA ISMAIL
+### Junior Full-Stack Developer | Python • Django • HTML • CSS
 
-### Junior Full-Stack Developer | Python • Django • Web Technologies
+<p align="left">
+  <a href="https://github.com/progdatatofa">
+    <img src="https://img.shields.io/badge/GitHub-progdatatofa-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/yahaya-mustapha-a1466a2b4">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
 
-**Building practical applications. Solving problems. Growing through code.**
+## About Me
 
-<a href="https://github.com/progdatatofa">
-<img src="https://img.shields.io/badge/GitHub-progdatatofa-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="https://www.linkedin.com/in/yahaya-mustapha-a1466a2b4">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="mailto:yahyerh01@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+I'm a Junior Full-Stack Developer from Kano, Nigeria, with a background in Computer Science and practical experience building web applications using Python, Django, HTML, and CSS.
 
-</div>
+I enjoy developing functional applications, solving problems, learning new technologies, and improving my software development skills.
 
----
+- 🎓 BSc Computer Science — Bayero University Kano
+- 💻 Focused on Python, Django, and full-stack web development
+- 🔧 Experienced in building CRUD applications and authentication systems
+- 🌱 Continuously improving my frontend and backend development skills
+- 🤝 Open to internships, junior developer opportunities, and collaboration
 
-## 👨‍💻 About Me
+## Technical Skills
 
-I'm a Computer Science graduate and Junior Full-Stack Developer passionate about building useful, functional, and user-focused software applications.
+**Programming Languages**
+- Python
+- Java
+- C++
 
-My primary development experience is with **Python and Django** for backend development, alongside **HTML5 and CSS3** for building user-facing interfaces.
+**Web Development**
+- HTML5
+- CSS3
+- Django
+- Django Templates
+- Responsive Web Design
 
-I have practical experience developing database-driven applications, implementing authentication systems, building CRUD functionality, integrating frontend interfaces with backend logic, and deploying Django applications to cloud hosting platforms.
+**Database**
+- SQLite
+- MySQL
+- JSON
 
-I enjoy solving real-world problems through software development and continuously improving my technical skills through hands-on projects.
+**Tools**
+- Git and GitHub
+- VS Code
+- Android Studio
 
-- 🎓 B.Sc. Computer Science — Bayero University Kano
-- 💻 Backend Development: Python and Django
-- 🌐 Frontend Development: HTML5, CSS3 and Django Templates
-- 🗄️ Database Design and Management
-- 🚀 Cloud Deployment Experience: Railway
-- 🧪 Manual Functional Testing and Debugging
-- 🌱 Currently expanding my frontend and API development skills.
-
----
-
-## 🛠️ Technical Skills
-
-<div align="center">
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp" />
-
-### Web Development
-
-<img src="https://skillicons.dev/icons?i=django,html,css" />
-
-### Databases and Development Tools
-
-<img src="https://skillicons.dev/icons?i=sqlite,git,github,vscode,androidstudio" />
-
-</div>
-
-**Backend:** Python, Django, Django ORM, Authentication, CRUD Operations, URL Routing.
-
-**Frontend:** HTML5, CSS3, Django Templates, Template Inheritance, Responsive Web Design.
-
-**Databases:** SQLite, SQL Fundamentals, Relational Database Concepts, JSON.
-
-**Deployment & Testing:** Railway Cloud Hosting, Deployment Configuration, Manual Functional Testing, Debugging.
-
-**Core Concepts:** Object-Oriented Programming, Data Structures and Algorithms, Recursion, Problem-Solving.
-
----
-
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 1. JobHub — Job and Talent Management Platform
 
-A Django-powered web application designed to support job and talent management through user accounts, profile management, and talent discovery.
+A Django-based web application designed to connect job seekers and employers.
 
 **Key Features**
+- User registration and authentication
+- User profile management
+- Talent directory
+- Database-driven application functionality
 
-- User registration and authentication.
-- Account and profile management.
-- Talent directory and profile discovery.
-- Database-driven application functionality.
-- Django models, views, templates, forms, and URL routing.
+**Repository:**  
+https://github.com/progdatatofa/JobHub.git
 
-**Technologies:** Python • Django • HTML5 • CSS3 • SQLite
+### 2. Task Management Application
 
-<div align="center">
-
-<a href="https://github.com/progdatatofa/JobHub">
-<img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github" />
-</a>
-
-<a href="https://jobhub-production-f6ba.up.railway.app">
-<img src="https://img.shields.io/badge/PREVIOUS_RAILWAY_DEPLOYMENT-7B2CEB?style=for-the-badge&logo=railway" />
-</a>
-
-</div>
-
-**Previous Railway URL:**  
-https://jobhub-production-f6ba.up.railway.app
-
-*Deployment note: Successfully deployed to Railway and previously accessible. The trial hosting period has expired, so the demo is currently inactive.*
-
----
-
-### 2. Task Management Web Application
-
-A Django-based task management platform that helps users organize and manage their daily activities.
+A Django-based task management application that allows users to organize and manage their daily tasks.
 
 **Key Features**
+- User authentication
+- Create, update, and delete tasks
+- Task search and filtering
+- Dashboard statistics
+- Database integration
 
-- User registration and authentication.
-- Task creation, viewing, updating, and deletion.
-- Task search and filtering.
-- Dashboard with task statistics.
-- Database operations using Django ORM.
+**Repository:**  
+https://github.com/progdatatofa/TaskManager.git
 
-**Technologies:** Python • Django • HTML5 • CSS3 • SQLite
+### 3. Expenses Tracker
 
-<div align="center">
+A Python application for recording and managing expenses using JSON-based data storage.
 
-<a href="https://github.com/progdatatofa/TaskManager">
-<img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github" />
-</a>
+**Repository:**  
+https://github.com/progdatatofa/ExpensesTracker.git
 
-<a href="https://mobile-task-manager-production.up.railway.app">
-<img src="https://img.shields.io/badge/PREVIOUS_RAILWAY_DEPLOYMENT-7B2CEB?style=for-the-badge&logo=railway" />
-</a>
+## Project Deployments
 
-</div>
+The following applications were previously deployed on Railway. Their free trial hosting has expired, so the deployment URLs are currently inactive.
 
-**Previous Railway URL:**  
-https://mobile-task-manager-production.up.railway.app
+**JobHub — Previous Railway Deployment**
 
-*Deployment note: Successfully deployed to Railway and previously accessible. The trial hosting period has expired, so the demo is currently inactive.*
+🔗 https://jobhub-production-f6ba.up.railway.app
 
----
+**Task Manager — Previous Railway Deployment**
 
-### 3. Kuloftop Expense Tracker
+🔗 https://mobile-task-manager-production.up.railway.app
 
-A Python application designed to record and manage expense information using JSON-based data storage.
+## Additional Experience
 
-**Technologies:** Python • JSON
-
-<a href="https://github.com/progdatatofa/ExpensesTracker">
-<img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github" />
-</a>
-
----
-
-## 📱 Other Development Projects
-
-**Bus Transport System**
 - Android application development using Java and Android Studio.
+- Contributed to Bus Transport System and Delivery Management System projects.
+- Practical experience with application development, debugging, and manual testing.
 
-**Delivery Management Application**
-- Android application development using Java, JSON, and SharedPreferences.
+## Education
 
-**Kuloftop Neural SMS**
-- Python-based student management application.
+**BSc Computer Science**  
+Bayero University Kano  
+CGPA: 4.26
 
----
+## Certifications
 
-## ☁️ Deployment & Development Experience
+- Professional Certificate in Backend Development — Digital Cloud Solution
+- Jobberman Certificate of Soft Skills
 
-- Successfully deployed Django web applications using Railway cloud hosting.
-- Configured deployment environments and application startup.
-- Manually tested authentication, CRUD operations, form submissions, database interactions, search, and filtering.
-- Identified and resolved development issues through debugging.
-- Used Git and GitHub for source code management.
+## GitHub Statistics
 
----
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=progdatatofa&show_icons=true&theme=github_dark&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=progdatatofa&layout=compact&theme=github_dark&hide_border=true" height="165" />
+</p>
 
-## 🎓 Education
+## Contact
 
-**Bachelor of Science (B.Sc.) in Computer Science**
-
-Bayero University Kano, Nigeria
-
-**CGPA: 4.26**
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=progdatatofa&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=progdatatofa&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://streak-stats.demolab.com?user=progdatatofa&theme=tokyonight&hide_border=true" />
-
-</div>
+- **Email:** yahyerh01@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/yahaya-mustapha-a1466a2b4
+- **GitHub:** https://github.com/progdatatofa
 
 ---
 
-## 🤝 Let's Connect
-
-I'm open to junior software development opportunities, collaboration, and learning from other developers.
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/yahaya-mustapha-a1466a2b4">
-<img src="https://img.shields.io/badge/LinkedIn-Yahaya_Mustapha_Ismail-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-
-<a href="mailto:yahyerh01@gmail.com">
-<img src="https://img.shields.io/badge/Email-yahyerh01%40gmail.com-EA4335?style=for-the-badge&logo=gmail" />
-</a>
-
-<br/>
-
-**Learning • Building • Improving**
-
-</div>
+⭐ Thanks for visiting my profile!
